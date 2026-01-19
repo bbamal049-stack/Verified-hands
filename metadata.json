@@ -1,0 +1,9 @@
+{
+  "name": "Verified Hands",
+  "description": "AI-powered skill certification platform for skilled trades. Upload proof of work, get certified instantly.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
